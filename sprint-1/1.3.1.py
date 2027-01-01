@@ -60,7 +60,5 @@ else:
     print('НЕТ')
 
 
-
-
-
-
+print('Russia')
+print('county')
